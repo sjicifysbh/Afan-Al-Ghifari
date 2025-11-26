@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito:wght@500;700&display=swap');
+
+body {
+  background: linear-gradient(135deg, #232e33 0%, #304458 34%, #5187a6 79%, #b9eaff 100%);
+  font-family: 'Nunito', 'Quicksand', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.container-prof {
+  display: flex;
+  max-width: 720px;
+  margin: 5vh auto 0 auto;
+  background: rgba(34, 43, 50, 0.98);
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 38px rgba(30,38,44,.13);
+  overflow: hidden;
+}
+
+.side-menu {
+  background: linear-gradient(150deg, #2e3941 60%, #41566a 100%);
+  width: 120px;
+  min-height: 320px;
+  padding: 2rem 1.1rem 1.2rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+.side-menu img {
+  width: 54px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(72,93,121,.10);
+  margin-bottom: 1.2rem;
+}
+.side-menu button {
+  background: linear-gradient(90deg,#3e96df 60%,#223040 100%);
+  color: #eef6fe;
+  border: none;
+  border-radius: 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: .5rem 1.3rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  font-family: inherit;
+  transition: background .17s;
+}
+.side-menu button:hover {
+  background: linear-gradient(90deg,#3375aa,#191c20 93%);
+}
+.content {
+  flex: 1;
+  padding: 2.5rem 2rem;
+  color: #eaf3fa;
+}
+.content h1 {
+  font-size: 1.21rem;
+  color: #3e96df;
+  margin-bottom: .15rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+}
+.content h2 {
+  color: #99b5d6;
+  margin-top: .1rem;
+  font-size: 1.3rem;
+  margin-bottom: 1.2rem;
+  font-family: 'Quicksand', sans-serif;
+  letter-spacing: .2px;
+}
+.perkenalan {
+  color: #aec9e7;
+  font-size: 1.04rem;
+  margin-bottom: 1.7rem;
+}
+
+
+.sosmed {
+  display: flex;
+  gap: 1rem;
+}
+.tiktok, .wa {
+  padding: .5rem 1.5rem;
+  border-radius: 2rem;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: background .15s;
+  box-shadow: 0 2px 9px rgba(62,150,223,.08);
+  display: inline-block;
+  border: none;
+}
+
+/* Tombol TikTok dengan gradasi warna khas */
+.tiktok {
+  background: linear-gradient(90deg, #333 13%, #25F4EE 59%, #FE2C55 100%);
+}
+.tiktok:hover {
+  background: linear-gradient(90deg, #23272e 10%, #1CB4BC 60%, #E92652 100%);
+}
+
+/* Tombol WhatsApp dengan gradasi lebih halus */
+.wa {
+  background: linear-gradient(100deg, #41e87b 10%, #35b463 53%, #345c4e 100%);
+}
+.wa:hover {
+  background: linear-gradient(100deg, #2ec76b 17%, #298c51 70%, #15251e 100%);
+}

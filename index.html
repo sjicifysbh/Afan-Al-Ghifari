@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFAN | XI TJKT 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aesthetic-wrap">
+    <div class="welcome-side">
+      <h1>Selamat Datang!</h1>
+      <p>Masuk ke akun Anda untuk akses Profil.</p>
+      <img src="user icon.png" alt="User Icon">
+    </div>
+    <div class="form-side">
+      <form id="loginForm">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Masuk</button>
+        <div id="errorMsg"></div>
+      </form>
+    </div>
+  </div>
+  <script>
+    document.getElementById('loginForm').onsubmit = function(e) {
+      e.preventDefault();
+      const user = document.getElementById('username').value;
+      const pw = document.getElementById('password').value;
+      if(user === 'Afan' && pw === '1111') {
+        window.location.href = 'dashboard.html';
+      } else {
+        document.getElementById('errorMsg').textContent = 'Username atau password salah!';
+      }
+    }
+  </script>
+</body>
+</html>
